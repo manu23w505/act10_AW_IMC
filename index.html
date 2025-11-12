@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Índice de Masa Corporal (IMC)</h1>
+        <p>Calcula tu IMC y conoce tu estado de salud</p>
+    </header>
+    <main class="container">
+        <section class="formulario">
+            <h2>Calculadora de IMC</h2>
+            <form id="forma">
+                <label for="peso">Peso (kg)</label>
+                <input type="number" id="peso" placeholder="Ejemplo: 70" required>
+                
+                <label for="altura">Altura (m)</label>
+                <input type="number" step="0.01" id="altura" placeholder="Ejemplo: 1.75" required>
+
+                <input type="submit" value="Calcular IMC">
+            </form>
+        </section>
+        <section>
+            <h2>Resultado IMC</h2>
+            <p id="resultado"></p>
+        </section>
+
+    </main>
+    <script src="js/miScript.js"></script>
+</body>
+</html>
